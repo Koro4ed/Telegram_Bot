@@ -1,0 +1,8 @@
+aiogram
+celery
+redis
+httpx
+pydantic-settings
+python-jose[cryptography]
+pytest
+fakeredis
